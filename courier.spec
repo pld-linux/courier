@@ -12,12 +12,12 @@
 Summary:	Courier mail server
 Summary(pl.UTF-8):	Serwer poczty Courier
 Name:		courier
-Version:	2.0.3
-Release:	2
+Version:	2.0.10
+Release:	1
 License:	GPL v3 with OpenSSL exception
 Group:		Networking/Daemons
 Source0:	https://downloads.sourceforge.net/courier/%{name}-%{version}.tar.bz2
-# Source0-md5:	c9e2d8116081c64ebcd68f22dfb4144f
+# Source0-md5:	59657bf0c11bcafb0f42f420c47a9d8d
 Patch1:		%{name}-withoutfam.patch
 Patch2:		%{name}-maildir.patch
 Patch3:		%{name}-sendmail_dir.patch
@@ -994,7 +994,7 @@ fi
 %defattr(644,root,root,755)
 %attr(700,daemon,daemon) %{_sysconfdir}/webmlmrc
 %attr(755,root,root) %{_bindir}/webmlmd
-%attr(755,root,root) %{_bindir}/webmlmd.rc
+%attr(755,root,root) %{_libexecdir}/courier/webmlmd.rc
 %dir %{_libexecdir}/courier/webmail
 %attr(755,root,root) %{_libexecdir}/courier/webmail/webmlm
 %{_docdir}/courier/webmlmd.html
